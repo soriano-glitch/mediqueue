@@ -1,0 +1,10 @@
+{
+  "description": "Streamline appointment booking and queue management for rural health units, enhancing patient experience and operational efficiency for doctors and staff.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
